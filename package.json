@@ -1,5 +1,5 @@
 {
-  "name": "encrychat",
+  "name": "encrychat_back",
   "version": "1.0.0",
   "description": "an encrypted / secured chat",
   "main": "index.js",
